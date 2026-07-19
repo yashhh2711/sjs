@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Joseph's School | Nichlaul, Maharajganj, UP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2447;
+  --navy-light:#123a6b;
+  --gold:#F5A623;
+  --gold-dark:#E08E00;
+  --yellow:#FFC107;
+  --cream:#FAF8F3;
+  --text:#2b2b2b;
+  --muted:#6b7280;
+  --border:#e9e9e9;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Poppins',Arial,sans-serif;color:var(--text);background:#fff;line-height:1.65;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+img{max-width:100%;display:block;}
+.container{max-width:1200px;margin:0 auto;padding:0 24px;}
+svg.icon{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;}
+
+/* Topbar */
+.topbar{background:var(--navy);color:#cfd8e6;font-size:13px;}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;padding:9px 24px;flex-wrap:wrap;gap:8px;}
+.topbar-left{display:flex;gap:22px;flex-wrap:wrap;}
+.topbar-left span{display:flex;align-items:center;gap:7px;}
+.topbar-right{display:flex;align-items:center;gap:18px;}
+.topbar-right a{color:#cfd8e6;transition:.2s;}
+.topbar-right a:hover{color:var(--gold);}
+.social-icons{display:flex;gap:10px;}
+.social-icons a{
+  width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,.3);
+  display:flex;align-items:center;justify-content:center;
+}
+.social-icons a:hover{background:var(--gold);border-color:var(--gold);color:var(--navy);}
+.social-icons svg{width:13px;height:13px;}
+
+/* Header */
+header.main-header{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06);position:sticky;top:0;z-index:100;}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand svg{width:52px;height:58px;flex-shrink:0;}
+.brand img.logo{width:58px;height:58px;object-fit:contain;flex-shrink:0;}
+.brand-text h1{font-size:21px;color:var(--navy);font-weight:700;letter-spacing:.3px;}
+.brand-text p{font-size:11.5px;color:var(--gold-dark);font-weight:600;letter-spacing:.3px;}
+
+nav.primary-nav{margin-left:auto;}
+nav.primary-nav ul{display:flex;gap:28px;align-items:center;}
+nav.primary-nav a.nav-link{
+  font-weight:600;font-size:14.5px;color:var(--navy);padding:6px 2px;
+  border-bottom:2px solid transparent;transition:.2s;display:flex;align-items:center;gap:4px;
+}
+nav.primary-nav a.nav-link:hover,nav.primary-nav a.nav-link.active{color:var(--gold-dark);border-bottom-color:var(--gold);}
+
+.btn{
+  display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);
+  padding:12px 24px;border-radius:6px;font-weight:700;font-size:14px;border:none;cursor:pointer;
+  transition:.2s;white-space:nowrap;
+}
+.btn:hover{background:var(--gold-dark);color:#fff;}
+.menu-toggle{
+  display:none;background:none;border:none;font-size:26px;color:var(--navy);cursor:pointer;
+  width:40px;height:40px;align-items:center;justify-content:center;flex-shrink:0;
+}
+.nav-backdrop{display:none;}
+
+/* Hero */
+.hero{
+  position:relative;min-height:480px;display:flex;align-items:center;color:#fff;
+  background:
+    linear-gradient(100deg, rgba(11,36,71,.9) 0%, rgba(11,36,71,.62) 45%, rgba(11,36,71,.18) 78%),
+    url('images/hero-bg.jpg') center/cover no-repeat;
+}
+.hero-content{max-width:640px;padding:76px 0;}
+.hero-content .eyebrow{color:var(--gold);font-weight:700;letter-spacing:1px;font-size:18px;}
+.hero-content .best-badge{display:inline-block;background:linear-gradient(90deg,var(--gold),#ffdd7a);color:var(--navy);font-weight:800;font-size:13px;letter-spacing:.5px;padding:7px 16px;border-radius:30px;margin:6px 0 14px;box-shadow:0 6px 16px rgba(212,175,55,.35);}
+.hero-content h2{font-size:52px;font-weight:800;line-height:1.14;margin:8px 0 16px;}
+.hero-content p{font-size:17px;color:#e3e8f0;margin-bottom:28px;max-width:520px;}
+.hero-dots{display:flex;gap:8px;padding-bottom:22px;position:relative;z-index:2;}
+.hero-dots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.5);}
+.hero-dots span.active{background:var(--gold);}
+
+/* Feature strip */
+.features{display:grid;grid-template-columns:repeat(4,1fr);margin-top:-48px;position:relative;z-index:5;}
+.feature-card{
+  background:#fff;padding:32px 24px;text-align:center;box-shadow:0 10px 28px rgba(11,36,71,.09);
+  border-right:1px solid var(--border);transition:.2s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,36,71,.14);}
+.feature-card:last-child{border-right:none;}
+.feature-icon{
+  width:60px;height:60px;border-radius:50%;background:var(--navy);
+  display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--gold);
+}
+.feature-card h3{font-size:17px;color:var(--navy);margin-bottom:8px;font-weight:700;}
+.feature-card p{font-size:13.5px;color:var(--muted);}
+
+/* Sections */
+.section{padding:80px 0;}
+.section.alt{background:var(--cream);}
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+.tag{color:var(--gold-dark);font-weight:700;letter-spacing:.4px;text-transform:uppercase;font-size:13px;}
+.section h2.title{font-size:32px;color:var(--navy);margin:10px 0 18px;font-weight:800;}
+.section p.body-text{color:var(--muted);margin-bottom:18px;font-size:15px;}
+.img-frame{border-radius:12px;overflow:hidden;box-shadow:0 20px 44px rgba(11,36,71,.16);}
+
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:26px 10px;margin-top:30px;box-shadow:0 8px 20px rgba(11,36,71,.05);}
+.stat-strip .stat{text-align:center;border-right:1px solid var(--border);}
+.stat-strip .stat:last-child{border-right:none;}
+.stat-strip .num{font-size:27px;font-weight:800;color:var(--navy);}
+.stat-strip .num.gold{color:var(--gold-dark);}
+.stat-strip .label{font-size:12.5px;color:var(--muted);}
+
+/* Core values */
+.section-head{max-width:640px;margin:0 auto 46px;text-align:center;}
+.section-head .tag{display:block;}
+.section-head h2{font-size:32px;color:var(--navy);margin:10px 0;font-weight:800;}
+.section-head p{color:var(--muted);font-size:15px;}
+.values-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;}
+.value-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:28px 20px;text-align:center;transition:.2s;}
+.value-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,36,71,.12);}
+.value-icon{width:60px;height:60px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;}
+.value-card h4{color:var(--navy);font-size:15.5px;margin-bottom:6px;font-weight:700;}
+.value-card p{font-size:13px;color:var(--muted);}
+
+/* Principal */
+.quote-card{background:var(--cream);border-radius:14px;padding:38px;position:relative;border:1px solid var(--border);}
+.quote-card .quote-mark{font-size:64px;color:var(--gold);line-height:0;font-family:Georgia,serif;display:block;margin-bottom:8px;}
+.signature{font-family:'Brush Script MT',cursive;font-size:26px;color:var(--navy);margin:16px 0 4px;}
+.principal-name{color:var(--navy);font-weight:700;font-size:16px;}
+.principal-role{color:var(--muted);font-size:13px;}
+.principal-photo-card{text-align:center;}
+.principal-photo-card .img-frame{max-width:280px;margin:0 auto 18px;}
+.principal-photo-card .img-frame img{aspect-ratio:1/1;object-fit:cover;}
+.principal-photo-card h4{color:var(--navy);font-size:18px;font-weight:700;}
+.principal-photo-card span{color:var(--gold-dark);font-size:13.5px;font-weight:600;}
+
+/* Why list */
+.why-list li{display:flex;gap:12px;padding:10px 0;font-size:14.5px;color:var(--text);align-items:flex-start;font-weight:500;}
+.check{width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;margin-top:2px;}
+
+/* Panels */
+.info-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;}
+.panel{background:var(--navy);border-radius:12px;overflow:hidden;color:#fff;}
+.panel-header{background:var(--navy-light);padding:18px 24px;font-weight:700;font-size:17px;display:flex;align-items:center;gap:10px;}
+.panel-body{padding:10px 24px 22px;}
+.announce-item{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid rgba(255,255,255,.12);}
+.announce-item:last-child{border-bottom:none;}
+.date-badge{background:var(--gold);color:var(--navy);border-radius:8px;min-width:58px;height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;}
+.date-badge .day{font-size:19px;line-height:1;}
+.date-badge .mon{font-size:11px;text-transform:uppercase;}
+.announce-item h4{font-size:15px;margin-bottom:4px;}
+.announce-item p{font-size:13px;color:#c3cde0;}
+.viewall{color:var(--gold);font-weight:700;font-size:14px;display:inline-flex;gap:6px;margin-top:8px;}
+.quick-links a{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14.5px;font-weight:500;}
+.quick-links a:last-child{border-bottom:none;}
+.quick-links a:hover{color:var(--gold);}
+
+/* Gallery */
+.gallery-subhead{text-align:center;margin:0 0 30px;}
+.gallery-subhead h3{font-size:24px;color:var(--navy);font-weight:800;display:inline-block;position:relative;padding-bottom:10px;}
+.gallery-subhead h3::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:60px;height:3px;background:var(--gold);border-radius:2px;}
+.gallery-subhead p{color:var(--muted);font-size:14px;margin-top:6px;}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:50px;}
+.gallery-item{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:1/1;box-shadow:0 10px 26px rgba(11,36,71,.12);cursor:pointer;border:1px solid var(--border);}
+.gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease;}
+.gallery-item:hover img{transform:scale(1.08);}
+.gallery-item .gcap{position:absolute;left:0;right:0;bottom:0;padding:10px 12px 8px;background:linear-gradient(0deg,rgba(11,36,71,.85),rgba(11,36,71,0));color:#fff;font-size:12px;font-weight:600;opacity:0;transform:translateY(8px);transition:.25s;}
+.gallery-item:hover .gcap{opacity:1;transform:translateY(0);}
+.gallery-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:34px;flex-wrap:wrap;}
+.gallery-tabs span{background:#fff;border:1px solid var(--border);color:var(--navy);font-size:13px;font-weight:600;padding:8px 18px;border-radius:30px;}
+.gallery-tabs span.active{background:var(--navy);color:#fff;border-color:var(--navy);}
+@media(max-width:980px){.gallery-grid{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:600px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px;}}
+
+/* CTA */
+.cta-band{background:linear-gradient(120deg,var(--navy),var(--navy-light));color:#fff;text-align:center;padding:60px 0;}
+.cta-band h3{font-size:28px;font-weight:800;margin-bottom:10px;}
+.cta-band p{color:#c3cde0;margin-bottom:26px;font-size:15px;}
+
+/* Footer */
+footer{background:var(--navy);color:#c3cde0;padding-top:60px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1.1fr;gap:30px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.12);}
+.footer-brand{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px;}
+.footer-brand svg{width:40px;height:46px;flex-shrink:0;}
+.footer-brand img.logo{width:52px;height:52px;object-fit:contain;flex-shrink:0;background:#fff;border-radius:6px;padding:3px;}
+.footer-brand h3{color:#fff;font-size:19px;}
+.footer-brand p{font-size:12px;color:var(--gold);font-weight:600;}
+footer h4{color:#fff;font-size:15.5px;margin-bottom:18px;}
+footer .flinks li{margin-bottom:11px;font-size:14px;}
+footer .flinks a:hover{color:var(--gold);}
+.footer-social{display:flex;gap:10px;margin-top:16px;}
+.footer-social a{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;}
+.footer-social a:hover{background:var(--gold);color:var(--navy);}
+.footer-social svg{width:15px;height:15px;}
+.contact-item{display:flex;gap:10px;margin-bottom:13px;font-size:14px;align-items:flex-start;}
+.bottom-bar{background:var(--yellow);color:var(--navy);font-size:13px;font-weight:600;padding:15px 0;}
+.bottom-bar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.bottom-bar a{font-weight:700;}
+
+/* ---------- Mobile nav (slide-down panel) ---------- */
+@media(max-width:980px){
+  .nav-wrap{flex-wrap:wrap;}
+  nav.primary-nav{
+    display:block;order:5;flex-basis:100%;width:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.primary-nav.open{max-height:520px;}
+  nav.primary-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 0 14px;border-top:1px solid var(--border);}
+  nav.primary-nav li{width:100%;}
+  nav.primary-nav a.nav-link{
+    padding:13px 4px;border-bottom:1px solid var(--border);width:100%;font-size:15px;
+  }
+  nav.primary-nav a.nav-link.active{background:var(--cream);}
+  .menu-toggle{display:flex;}
+}
+
+@media(max-width:980px){
+  .features{grid-template-columns:repeat(2,1fr);}
+  .feature-card{border-right:none;border-bottom:1px solid var(--border);}
+  .two-col{grid-template-columns:1fr;}
+  .info-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .values-grid{grid-template-columns:repeat(2,1fr);}
+  .stat-strip{grid-template-columns:repeat(2,1fr);}
+  .hero-content h2{font-size:42px;}
+  .section{padding:60px 0;}
+}
+
+@media(max-width:768px){
+  .topbar .container{justify-content:center;text-align:center;}
+  .topbar-left{justify-content:center;width:100%;gap:14px;font-size:12px;}
+  .topbar-right{justify-content:center;width:100%;}
+  .brand-text h1{font-size:17px;}
+  .brand-text p{font-size:10px;}
+  .brand img.logo{width:46px;height:46px;}
+  .hero{min-height:auto;}
+  .hero-content{padding:56px 0 40px;max-width:100%;}
+  .hero-content h2{font-size:34px;}
+  .hero-content p{font-size:15.5px;}
+  .features{margin-top:-30px;grid-template-columns:1fr 1fr;}
+  .feature-card{padding:22px 14px;}
+  .section-head h2, .section h2.title{font-size:26px;}
+  .quote-card{padding:26px;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px;}
+}
+
+@media(max-width:600px){
+  .container{padding:0 16px;}
+  .hero-content h2{font-size:30px;}
+  .hero-content .best-badge{font-size:11.5px;padding:6px 12px;}
+  .hero-content p{font-size:14.5px;}
+  .btn{padding:11px 18px;font-size:13.5px;}
+  .features{grid-template-columns:1fr 1fr;gap:1px;}
+  .feature-icon{width:48px;height:48px;}
+  .feature-card h3{font-size:15px;}
+  .feature-card p{font-size:12.5px;}
+  .stat-strip{grid-template-columns:1fr 1fr;padding:18px 8px;}
+  .stat-strip .num{font-size:22px;}
+  .values-grid{grid-template-columns:1fr 1fr;}
+  .value-card{padding:20px 14px;}
+  .footer-grid{grid-template-columns:1fr;gap:30px;text-align:left;}
+  .bottom-bar .container{flex-direction:column;text-align:center;}
+  .section{padding:48px 0;}
+  .section-head h2, .section h2.title{font-size:23px;}
+  .gallery-tabs span{font-size:12px;padding:7px 14px;}
+}
+
+@media(max-width:420px){
+  .brand-text p{display:none;}
+  .topbar-left{flex-direction:column;gap:4px;}
+  .features{grid-template-columns:1fr;}
+  .values-grid{grid-template-columns:1fr;}
+  .stat-strip{grid-template-columns:1fr 1fr;}
+  .hero-content h2{font-size:26px;}
+}
+</style>
+<style>
+#adminPage{
+  --a-navy:#0B2447; --a-navy-light:#123a6b; --a-gold:#F5A623; --a-gold-dark:#E08E00;
+  --a-cream:#FAF8F3; --a-text:#2b2b2b; --a-muted:#6b7280; --a-border:#e9e9e9;
+  --a-danger:#c0392b; --a-ok:#1e7e34;
+  display:none;
+  font-family:'Poppins',Arial,sans-serif;color:var(--a-text);background:var(--a-cream);line-height:1.55;min-height:100vh;
+}
+#adminPage a{color:inherit;text-decoration:none;}
+#adminPage .wrap{max-width:1100px;margin:0 auto;padding:0 20px;}
+
+/* Top bar */
+#adminPage .a-header{background:var(--a-navy);color:#fff;padding:16px 0;}
+#adminPage .a-header .wrap{display:flex;align-items:center;justify-content:space-between;}
+#adminPage .a-header .brand{font-weight:800;font-size:18px;letter-spacing:.3px;}
+#adminPage .a-header .brand span{color:var(--a-gold);}
+#adminPage a.back{font-size:13px;color:#cfd8e6;}
+#adminPage a.back:hover{color:var(--a-gold);}
+#adminPage #logoutBtn{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;padding:7px 14px;border-radius:20px;font-size:13px;cursor:pointer;}
+#adminPage #logoutBtn:hover{border-color:var(--a-gold);color:var(--a-gold);}
+
+/* Login screen */
+#adminPage #loginScreen{min-height:80vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;}
+#adminPage .login-card{background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(11,36,71,.12);padding:40px 36px;max-width:380px;width:100%;}
+#adminPage .login-card h1{font-size:22px;color:var(--a-navy);margin-bottom:6px;}
+#adminPage .login-card p.sub{color:var(--a-muted);font-size:13.5px;margin-bottom:24px;}
+#adminPage .field{margin-bottom:16px;}
+#adminPage .field label{display:block;font-size:13px;font-weight:600;color:var(--a-navy);margin-bottom:6px;}
+#adminPage .field input, #adminPage .field select, #adminPage .field textarea{
+  width:100%;padding:10px 12px;border:1.5px solid var(--a-border);border-radius:8px;font-family:inherit;font-size:14px;
+}
+#adminPage .field input:focus, #adminPage .field select:focus, #adminPage .field textarea:focus{outline:none;border-color:var(--a-gold);}
+#adminPage .a-btn{
+  display:inline-block;background:var(--a-navy);color:#fff;border:none;padding:11px 22px;border-radius:8px;
+  font-weight:600;font-size:14px;cursor:pointer;transition:.2s;
+}
+#adminPage .a-btn:hover{background:var(--a-navy-light);}
+#adminPage .a-btn.gold{background:var(--a-gold);color:var(--a-navy);}
+#adminPage .a-btn.gold:hover{background:var(--a-gold-dark);color:#fff;}
+#adminPage .a-btn.danger{background:#fff;color:var(--a-danger);border:1.5px solid var(--a-danger);padding:6px 12px;font-size:12.5px;}
+#adminPage .a-btn.danger:hover{background:var(--a-danger);color:#fff;}
+#adminPage .a-btn.block{width:100%;}
+#adminPage #loginError{color:var(--a-danger);font-size:13px;margin-top:10px;display:none;}
+
+/* Dashboard */
+#adminPage #dashboard{display:none;padding:32px 0 60px;}
+#adminPage .dash-head{margin-bottom:24px;}
+#adminPage .dash-head h1{color:var(--a-navy);font-size:24px;margin-bottom:4px;}
+#adminPage .dash-head p{color:var(--a-muted);font-size:14px;}
+#adminPage .tabs{display:flex;gap:8px;margin-bottom:24px;border-bottom:2px solid var(--a-border);}
+#adminPage .tab-btn{background:none;border:none;padding:11px 18px;font-size:14.5px;font-weight:600;color:var(--a-muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;}
+#adminPage .tab-btn.active{color:var(--a-navy);border-bottom-color:var(--a-gold);}
+#adminPage .panel-sec{display:none;}
+#adminPage .panel-sec.active{display:block;}
+#adminPage .card{background:#fff;border-radius:12px;box-shadow:0 4px 18px rgba(11,36,71,.06);padding:24px;margin-bottom:20px;}
+#adminPage .card h2{font-size:16px;color:var(--a-navy);margin-bottom:16px;}
+#adminPage .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media(max-width:640px){
+  #adminPage .grid2{grid-template-columns:1fr;}
+  #adminPage .a-header .wrap{flex-direction:column;gap:10px;text-align:center;}
+  #adminPage .dash-head h1{font-size:20px;}
+  #adminPage .tabs{overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;}
+  #adminPage .tab-btn{white-space:nowrap;padding:10px 14px;}
+  #adminPage .card{padding:18px;}
+  #adminPage .login-card{padding:30px 24px;}
+  #adminPage .g-list{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));}
+}
+#adminPage .save-msg{font-size:13px;color:var(--a-ok);margin-top:10px;display:none;}
+
+/* Gallery list */
+#adminPage .g-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:18px;}
+#adminPage .g-item{border:1px solid var(--a-border);border-radius:10px;overflow:hidden;background:#fff;}
+#adminPage .g-item img{width:100%;height:110px;object-fit:cover;display:block;background:#eee;}
+#adminPage .g-item .g-meta{padding:8px 10px;}
+#adminPage .g-item .g-meta .cap{font-size:12.5px;font-weight:600;color:var(--a-navy);}
+#adminPage .g-item .g-meta .cat{font-size:11px;color:var(--a-muted);margin-bottom:6px;}
+#adminPage .empty{color:var(--a-muted);font-size:13.5px;padding:18px 0;text-align:center;}
+
+/* Notice list */
+#adminPage .n-item{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid var(--a-border);}
+#adminPage .n-item:last-child{border-bottom:none;}
+#adminPage .n-item .n-badge{background:var(--a-navy);color:#fff;border-radius:8px;padding:6px 10px;text-align:center;font-size:12px;min-width:46px;}
+#adminPage .n-item .n-badge b{display:block;font-size:15px;}
+#adminPage .n-item .n-body{flex:1;}
+#adminPage .n-item .n-body h4{font-size:14px;color:var(--a-navy);}
+#adminPage .n-item .n-body p{font-size:13px;color:var(--a-muted);}
+#adminPage .note{font-size:12.5px;color:var(--a-muted);background:#fdf3e0;border:1px solid #f0d9a6;padding:10px 14px;border-radius:8px;margin-bottom:20px;}
+</style>
+
+</head>
+<body>
+<div id="mainSite">
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📍 Nichlaul, Maharajganj, Uttar Pradesh</span>
+      <span>📞 +91 7081989486</span>
+      <span>✉️ stjosephnic@gmail.com</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#">Alumni</a>
+      <a href="#">Careers</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact Us</a>
+      <div class="social-icons">
+        <a href="#"><svg class="icon" viewBox="0 0 24 24"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9.5v5l5-2.5z" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="main-header">
+  <div class="container nav-wrap">
+    <a href="#home" class="brand">
+      <img src="images/logo-header.png" alt="St. Joseph's School logo" class="logo">
+      <div class="brand-text">
+        <h1>ST. JOSEPH'S SCHOOL</h1>
+        <p>From Darkness To Light</p>
+      </div>
+    </a>
+    <nav class="primary-nav">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#values" class="nav-link">Core Values</a></li>
+        <li><a href="#why" class="nav-link">Why Us</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#announcements" class="nav-link">Announcements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#admin" class="nav-link" onclick="openAdminPage(event)">Admin</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn">Enquiry Now</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.querySelector('nav.primary-nav');
+  if(!toggle || !nav) return;
+  function closeNav(){
+    nav.classList.remove('open');
+    toggle.textContent = '☰';
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', function(){
+    var isOpen = nav.classList.toggle('open');
+    toggle.textContent = isOpen ? '✕' : '☰';
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a.nav-link').forEach(function(link){
+    link.addEventListener('click', closeNav);
+  });
+  document.addEventListener('click', function(e){
+    if(nav.classList.contains('open') && !nav.contains(e.target) && e.target !== toggle){
+      closeNav();
+    }
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 980) closeNav();
+  });
+})();
+</script>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <p class="eyebrow">Welcome to</p>
+      <span class="best-badge">🏆 Best School in the City</span>
+      <h2>St. Joseph's School</h2>
+      <p>From Darkness To Light — nurturing young minds in Nichlaul, Maharajganj with strong values, discipline and quality education.</p>
+      <a href="#about" class="btn">Discover More</a>
+    </div>
+  </div>
+  <div class="container hero-dots">
+    <span class="active"></span><span></span><span></span><span></span>
+  </div>
+</section>
+
+<div class="container">
+  <div class="features">
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9z"/><path d="M6 12.5V17c0 2 3 3.5 6 3.5s6-1.5 6-3.5v-4.5"/></svg></div>
+      <h3>Quality Education</h3>
+      <p>A strong academic foundation for lifelong success.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/><path d="M8 9h5M8 12h3"/></svg></div>
+      <h3>Experienced Faculty</h3>
+      <p>Dedicated teachers who guide and inspire students.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 4H4v2a4 4 0 0 0 4 4M16 4h4v2a4 4 0 0 1-4 4M12 12v3M9 19h6M10 15h4v4h-4z"/></svg></div>
+      <h3>Holistic Development</h3>
+      <p>Encouraging skills in sports, arts and leadership.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6M4 21h16"/></svg></div>
+      <h3>Modern Facilities</h3>
+      <p>Smart classrooms, labs, library, sports and more.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container two-col">
+    <div>
+      <p class="tag">About Us</p>
+      <h2 class="title">About St. Joseph's School</h2>
+      <p class="body-text">Located in Nichlaul, Maharajganj (Uttar Pradesh), St. Joseph's School believes in nurturing young minds to become confident, compassionate and responsible citizens. We provide a safe, supportive and value-driven environment where every child is encouraged to discover their true potential.</p>
+      <p class="body-text">From foundational learning to senior secondary education, our focus stays on academic excellence, moral values and all-round development.</p>
+      <div class="stat-strip">
+        <div class="stat"><div class="num">900+</div><div class="label">Students</div></div>
+        <div class="stat"><div class="num gold">55+</div><div class="label">Teachers</div></div>
+        <div class="stat"><div class="num">18+</div><div class="label">Years of Excellence</div></div>
+        <div class="stat"><div class="num">10+</div><div class="label">Awards Won</div></div>
+      </div>
+    </div>
+    <div class="img-frame">
+      <img src="images/about-photo.jpg" alt="St. Joseph's School campus">
+    </div>
+  </div>
+</section>
+
+<!-- CORE VALUES -->
+<section class="section alt" id="values">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">What Guides Us</span>
+      <h2>Our Core Values</h2>
+      <p>The principles that shape every classroom and every student at St. Joseph's School.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 6.5A2.5 2.5 0 0 1 6.5 4H20v17H6.5A2.5 2.5 0 0 1 4 19V6.5z"/></svg></div>
+        <h4>Excellence</h4>
+        <p>Striving for the highest standards in all that we do.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h4>Integrity</h4>
+        <p>Upholding honesty, respect and strong moral principles.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M8 12l3 3 5-6"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h4>Respect</h4>
+        <p>Valuing every individual and embracing diversity.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.6.5 1 1.2 1 2v.5h6v-.5c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></div>
+        <h4>Responsibility</h4>
+        <p>Encouraging discipline and accountability in students.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 6 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-6-3.5-9s1-6.5 3.5-9z"/></svg></div>
+        <h4>Compassion</h4>
+        <p>Building a caring community that serves society.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPAL -->
+<section class="section">
+  <div class="container two-col">
+    <div class="quote-card">
+      <span class="quote-mark">&ldquo;</span>
+      <p class="body-text">Welcome to St. Joseph's School, where learning is a joy, achievements are celebrated and character is built with care.</p>
+      <p class="body-text">We emphasise holistic education that empowers our students to become lifelong learners and responsible citizens of Nichlaul and beyond.</p>
+      <div class="principal-name">Principal</div>
+      <div class="principal-role">St. Joseph's School</div>
+    </div>
+    <div class="principal-photo-card">
+      <div class="img-frame">
+        <img src="images/principal-photo.jpg" alt="Principal, St. Joseph's School">
+      </div>
+      <h4>From the Principal's Desk</h4>
+      <span>St. Joseph's School, Nichlaul</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section alt" id="why">
+  <div class="container two-col">
+    <div>
+      <p class="tag">Why Choose Us</p>
+      <h2 class="title">Why Choose St. Joseph's School?</h2>
+      <ul class="why-list">
+        <li><span class="check">✓</span> Experienced and dedicated faculty</li>
+        <li><span class="check">✓</span> Smart classrooms and modern labs</li>
+        <li><span class="check">✓</span> Focus on academics, sports and arts</li>
+        <li><span class="check">✓</span> Safe and supportive environment</li>
+        <li><span class="check">✓</span> Individual attention for every child</li>
+        <li><span class="check">✓</span> Value-based, character-centred education</li>
+      </ul>
+    </div>
+    <div class="img-frame">
+      <img src="images/facilities-photo.jpg" alt="St. Joseph's School building">
+    </div>
+  </div>
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section class="section" id="announcements">
+  <div class="container info-grid">
+    <div class="panel">
+      <div class="panel-header">📢 Latest Announcements</div>
+      <div class="panel-body">
+        <div class="announce-item">
+          <div class="date-badge"><span class="day">♟</span><span class="mon">New</span></div>
+          <div><h4>Chess Club in Full Swing</h4><p>Our students are sharpening their strategy skills in friendly inter-house chess matches every week.</p></div>
+        </div>
+        <div class="announce-item">
+          <div class="date-badge"><span class="day">🗳</span><span class="mon">New</span></div>
+          <div><h4>Voter Awareness Day</h4><p>Students learned about the power of their vote in a special civic-awareness activity across the school.</p></div>
+        </div>
+        <div class="announce-item">
+          <div class="date-badge"><span class="day">20</span><span class="mon">Jun</span></div>
+          <div><h4>New Academic Session</h4><p>New session begins from 1st July. Admissions Open!</p></div>
+        </div>
+        <div class="announce-item">
+          <div class="date-badge"><span class="day">15</span><span class="mon">Jul</span></div>
+          <div><h4>Annual Sports Day</h4><p>Join us for a day of sports, fun and celebration.</p></div>
+        </div>
+        <a href="#" class="viewall">View All Announcements →</a>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-header">🔗 Quick Links</div>
+      <div class="panel-body quick-links">
+        <a href="#">Admission Enquiry <span>›</span></a>
+        <a href="#">Online Fee Payment <span>›</span></a>
+        <a href="#">Download Prospectus <span>›</span></a>
+        <a href="#">Academic Calendar <span>›</span></a>
+        <a href="#">Transport Information <span>›</span></a>
+        <a href="#">Student Portal <span>›</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section alt" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Our Moments</span>
+      <h2>Gallery</h2>
+      <p>A glimpse into life, learning and celebrations at St. Joseph's School, Nichlaul.</p>
+    </div>
+
+    <div class="gallery-tabs" id="galleryTabs">
+      <span class="active" data-cat="all">All</span>
+      <span data-cat="campus">Campus Life</span>
+      <span data-cat="sports">Sports</span>
+      <span data-cat="events">Events</span>
+      <span data-cat="mothersday">Mother's Day</span>
+    </div>
+
+    <div class="gallery-subhead">
+      <h3 id="galleryTitle">🏫 Life at St. Joseph's</h3>
+      <p id="gallerySub">From the morning assembly to the chess board and the ballot box — a look at everyday moments that shape our students.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-cat="campus"><img src="images/assembly-1.jpg" alt="Students of St. Joseph's School lined up in the field for morning assembly"><span class="gcap">Morning Assembly</span></div>
+      <div class="gallery-item" data-cat="sports"><img src="images/chess-club-1.jpg" alt="Students shaking hands before a friendly chess match"><span class="gcap">Chess Club Face-off</span></div>
+      <div class="gallery-item" data-cat="events"><img src="images/voters-day-boys.jpg" alt="Boy students showing their inked fingers after a voter awareness activity"><span class="gcap">Voter Awareness Day</span></div>
+      <div class="gallery-item" data-cat="events"><img src="images/voters-day-girls.jpg" alt="Girl students showing their inked fingers after a voter awareness activity"><span class="gcap">Every Vote Counts</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-9.jpg" alt="A little girl proudly holding up her Mother's Day artwork"><span class="gcap">Happy Mother's Day!</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-1.jpg" alt="Clay sculpture of a mother holding her child"><span class="gcap">Mother & Child Sculpture</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-2.jpg" alt="Painted clay figure with Mother's Day message"><span class="gcap">Happy Mother's Day, Siya</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-3.jpg" alt="Row of finished Mother's Day clay sculptures on display"><span class="gcap">Sculptures on Display</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-4.jpg" alt="Students posing with their clay sculptures"><span class="gcap">Proud Young Artists</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-5.jpg" alt="Students holding an unpainted clay sculpture"><span class="gcap">Shaping the Sculpture</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-6.jpg" alt="Students painting a mother and child clay figure"><span class="gcap">Adding the Colours</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-7.jpg" alt="Group of students painting a bride-like clay figure"><span class="gcap">Working Together</span></div>
+      <div class="gallery-item" data-cat="mothersday"><img src="images/mothersday-8.jpg" alt="Students painting small clay figures with poster colours"><span class="gcap">Fine Detailing</span></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('#galleryTabs span');
+  var items = document.querySelectorAll('#galleryGrid .gallery-item');
+  var titles = {
+    all: ['🏫 Life at St. Joseph\'s', 'From the morning assembly to the chess board and the ballot box — a look at everyday moments that shape our students.'],
+    campus: ['🏫 Campus Life', 'A day in the life of our students, on and off the classroom.'],
+    sports: ['♟️ Sports & Clubs', 'Building focus, strategy and sportsmanship, one match at a time.'],
+    events: ['🗳️ School Events', 'Special days that teach values beyond the textbook, like civic responsibility.'],
+    mothersday: ['💐 Mother\'s Day Celebration', 'Students crafted heartfelt clay sculptures honouring motherhood as part of our Mother\'s Day activity.']
+  };
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      var cat = tab.getAttribute('data-cat');
+      items.forEach(function(item){
+        var show = (cat === 'all' || item.getAttribute('data-cat') === cat);
+        item.style.display = show ? '' : 'none';
+      });
+      var t = titles[cat] || titles.all;
+      var titleEl = document.getElementById('galleryTitle');
+      var subEl = document.getElementById('gallerySub');
+      if (titleEl) titleEl.textContent = t[0];
+      if (subEl) subEl.textContent = t[1];
+    });
+  });
+})();
+</script>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="container">
+    <h3>Admissions for the new session are now open</h3>
+    <p>Give your child the foundation they deserve — visit our campus or enquire today.</p>
+    <a href="#contact" class="btn">Enquiry Now</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="images/logo-footer.png" alt="St. Joseph's School logo" class="logo">
+        <div>
+          <h3>ST. JOSEPH'S SCHOOL</h3>
+          <p>From Darkness To Light</p>
+        </div>
+      </div>
+      <p style="font-size:13.5px;">Nichlaul, Maharajganj, Uttar Pradesh</p>
+      <div class="footer-social">
+        <a href="#"><svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px;"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#"><svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px;"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#"><svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px;"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9.5v5l5-2.5z" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="flinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#values">Core Values</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#admin" onclick="openAdminPage(event)">Admin Login</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Student Life</h4>
+      <ul class="flinks">
+        <li><a href="#">Clubs &amp; Activities</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <ul class="flinks">
+        <li><a href="#">Circulars</a></li>
+        <li><a href="#">Study Materials</a></li>
+        <li><a href="#">Downloads</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <div class="contact-item">📍 <span>Nichlaul, Maharajganj, UP</span></div>
+      <div class="contact-item">📞 <span>+91 98765 43210</span></div>
+      <div class="contact-item">✉️ <span>info@stjosephnichlaul.edu.in</span></div>
+    </div>
+  </div>
+  <div class="bottom-bar">
+    <div class="container">
+      <span>© 2026 St. Joseph's School, Nichlaul. All Rights Reserved.</span>
+      <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+</div><!-- /#mainSite -->
+
+<!-- ================= ADMIN PANEL (merged) ================= -->
+<div id="adminPage">
+
+  <div class="a-header">
+    <div class="wrap">
+      <div class="brand">St. Joseph's <span>Admin</span></div>
+      <div style="display:flex;align-items:center;gap:16px;">
+        <a class="back" href="#home" onclick="closeAdminPage(event)">← Back to website</a>
+        <button id="logoutBtn" style="display:none;">Log out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGIN -->
+  <div id="loginScreen">
+    <div class="login-card">
+      <h1>Admin Login</h1>
+      <p class="sub">Sign in to manage the gallery and announcements.</p>
+      <div class="field">
+        <label for="user">Username</label>
+        <input type="text" id="user" autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="pass">Password</label>
+        <input type="password" id="pass" autocomplete="current-password">
+      </div>
+      <button class="a-btn block" id="loginBtn">Log in</button>
+      <p id="loginError">Incorrect username or password.</p>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard">
+    <div class="wrap">
+      <div class="dash-head">
+        <h1>Welcome back</h1>
+        <p>Add photos to the gallery and keep announcements up to date.</p>
+      </div>
+
+      <div class="note">⚠️ This admin panel stores changes in this browser only (no server/database). Use the same browser and device to keep your edits, and avoid clearing site data.</div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="gallery">📷 Gallery</button>
+        <button class="tab-btn" data-tab="notices">📢 Announcements</button>
+      </div>
+
+      <!-- GALLERY PANEL -->
+      <section class="panel-sec active" id="panel-gallery">
+        <div class="card">
+          <h2>Add a photo</h2>
+          <div class="grid2">
+            <div class="field">
+              <label>Photo</label>
+              <input type="file" id="gPhotoFile" accept="image/*">
+            </div>
+            <div class="field">
+              <label>Or image URL (optional if uploading a file)</label>
+              <input type="text" id="gPhotoUrl" placeholder="https://example.com/photo.jpg">
+            </div>
+            <div class="field">
+              <label>Caption</label>
+              <input type="text" id="gCaption" placeholder="e.g. Annual Day Celebrations">
+            </div>
+            <div class="field">
+              <label>Category</label>
+              <select id="gCategory">
+                <option>Mother's Day</option>
+                <option>Events</option>
+                <option>Sports</option>
+                <option>Campus Life</option>
+              </select>
+            </div>
+          </div>
+          <button class="a-btn gold" id="addPhotoBtn">Add Photo</button>
+          <p class="save-msg" id="photoMsg">Photo added.</p>
+        </div>
+
+        <div class="card">
+          <h2>Current photos (<span id="photoCount">0</span>)</h2>
+          <div class="g-list" id="photoList"></div>
+        </div>
+      </section>
+
+      <!-- NOTICES PANEL -->
+      <section class="panel-sec" id="panel-notices">
+        <div class="card">
+          <h2>Add a notice</h2>
+          <div class="grid2">
+            <div class="field">
+              <label>Day</label>
+              <input type="text" id="nDay" placeholder="e.g. 15" maxlength="2">
+            </div>
+            <div class="field">
+              <label>Month (3 letters)</label>
+              <input type="text" id="nMon" placeholder="e.g. Jul" maxlength="3">
+            </div>
+          </div>
+          <div class="field">
+            <label>Title</label>
+            <input type="text" id="nTitle" placeholder="e.g. Annual Sports Day">
+          </div>
+          <div class="field">
+            <label>Description</label>
+            <textarea id="nDesc" rows="2" placeholder="Short details about the notice"></textarea>
+          </div>
+          <button class="a-btn gold" id="addNoticeBtn">Add Notice</button>
+          <p class="save-msg" id="noticeMsg">Notice added.</p>
+        </div>
+
+        <div class="card">
+          <h2>Current announcements</h2>
+          <div id="noticeListAdmin"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+</div><!-- /#adminPage -->
+
+<script>
+// ---------- Page routing between main site and admin panel ----------
+function openAdminPage(e){
+  if(e) e.preventDefault();
+  document.getElementById('mainSite').style.display = 'none';
+  document.getElementById('adminPage').style.display = 'block';
+  window.scrollTo(0,0);
+  if(location.hash !== '#admin') history.pushState(null, '', '#admin');
+}
+function closeAdminPage(e){
+  if(e) e.preventDefault();
+  document.getElementById('adminPage').style.display = 'none';
+  document.getElementById('mainSite').style.display = 'block';
+  history.pushState(null, '', '#home');
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', function(){
+  if(location.hash === '#admin'){ openAdminPage(); }
+  else if(document.getElementById('adminPage').style.display === 'block'){ closeAdminPage(); }
+});
+if(location.hash === '#admin'){ openAdminPage(); }
+
+// ---------- Load uploaded gallery photos (public page) ----------
+(function(){
+  var grid = document.getElementById('galleryGrid');
+  if(!grid) return;
+  fetch('/api/gallery-list')
+    .then(function(r){ return r.json(); })
+    .then(function(items){
+      if(!Array.isArray(items) || !items.length) return;
+      items.forEach(function(it){
+        var div = document.createElement('div');
+        div.className = 'gallery-item';
+        var img = document.createElement('img');
+        img.src = it.src;
+        img.alt = it.caption || '';
+        img.loading = 'lazy';
+        var cap = document.createElement('span');
+        cap.className = 'gcap';
+        cap.textContent = it.caption || '';
+        div.appendChild(img);
+        div.appendChild(cap);
+        grid.insertBefore(div, grid.firstChild);
+      });
+    })
+    .catch(function(e){ console.error('Gallery load failed:', e); });
+})();
+
+(function(){
+  var USERNAME = 'sjs01234';
+  var PASSWORD = 'sjs@1234';
+  var SESSION_KEY = 'sjs_admin_session';
+  var NOTICE_KEY  = 'sjs_notices';
+  // Sent as a header on every gallery upload/delete request so random visitors
+  // can't hit the API directly. Set the SAME value as the ADMIN_TOKEN
+  // environment variable in your Netlify site settings.
+  var ADMIN_TOKEN = 'sjs@1234';
+
+  var DEFAULT_NOTICES = [
+    {day:'28', mon:'May', title:'Summer Vacation', desc:'School will remain closed from 1st June to 30th June.'},
+    {day:'20', mon:'Jun', title:'New Academic Session', desc:'New session begins from 1st July. Admissions Open!'},
+    {day:'15', mon:'Jul', title:'Annual Sports Day', desc:'Join us for a day of sports, fun and celebration.'}
+  ];
+
+  function getNotices(){
+    try{
+      var raw = localStorage.getItem(NOTICE_KEY);
+      return raw ? JSON.parse(raw) : DEFAULT_NOTICES.slice();
+    }catch(e){ return DEFAULT_NOTICES.slice(); }
+  }
+  function setNotices(items){ localStorage.setItem(NOTICE_KEY, JSON.stringify(items)); }
+
+  function escapeHtml(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  // ---------- Auth ----------
+  var loginScreen = document.getElementById('loginScreen');
+  var dashboard = document.getElementById('dashboard');
+  var logoutBtn = document.getElementById('logoutBtn');
+
+  function showDashboard(){
+    loginScreen.style.display = 'none';
+    dashboard.style.display = 'block';
+    logoutBtn.style.display = 'inline-block';
+    renderPhotos();
+    renderNoticesAdmin();
+  }
+  function showLogin(){
+    loginScreen.style.display = 'flex';
+    dashboard.style.display = 'none';
+    logoutBtn.style.display = 'none';
+  }
+
+  if(sessionStorage.getItem(SESSION_KEY) === 'true'){
+    showDashboard();
+  }
+
+  document.getElementById('loginBtn').addEventListener('click', function(){
+    var u = document.getElementById('user').value.trim();
+    var p = document.getElementById('pass').value;
+    var err = document.getElementById('loginError');
+    if(u === USERNAME && p === PASSWORD){
+      sessionStorage.setItem(SESSION_KEY, 'true');
+      err.style.display = 'none';
+      showDashboard();
+    } else {
+      err.style.display = 'block';
+    }
+  });
+  document.getElementById('pass').addEventListener('keydown', function(e){
+    if(e.key === 'Enter') document.getElementById('loginBtn').click();
+  });
+
+  logoutBtn.addEventListener('click', function(){
+    sessionStorage.removeItem(SESSION_KEY);
+    showLogin();
+  });
+
+  // ---------- Tabs ----------
+  document.querySelectorAll('#adminPage .tab-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#adminPage .tab-btn').forEach(function(b){ b.classList.remove('active'); });
+      document.querySelectorAll('#adminPage .panel-sec').forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById('panel-' + btn.getAttribute('data-tab')).classList.add('active');
+    });
+  });
+
+  // ---------- Gallery management (real upload via Netlify Functions) ----------
+  function renderPhotos(){
+    var list = document.getElementById('photoList');
+    list.innerHTML = '<div class="empty">Loading...</div>';
+    fetch('/api/gallery-list')
+      .then(function(r){ return r.json(); })
+      .then(function(items){
+        document.getElementById('photoCount').textContent = items.length;
+        if(!items.length){
+          list.innerHTML = '<div class="empty">No photos yet. Add one above.</div>';
+          return;
+        }
+        list.innerHTML = items.map(function(it){
+          return '<div class="g-item">'
+            + '<img src="'+escapeHtml(it.src)+'" alt="'+escapeHtml(it.caption)+'">'
+            + '<div class="g-meta">'
+            + '<div class="cap">'+escapeHtml(it.caption||'(no caption)')+'</div>'
+            + '<div class="cat">'+escapeHtml(it.category)+'</div>'
+            + '<button class="a-btn danger" data-id="'+escapeHtml(it.id)+'" data-action="delPhoto">Remove</button>'
+            + '</div></div>';
+        }).join('');
+      })
+      .catch(function(e){
+        list.innerHTML = '<div class="empty">Could not load photos. '+escapeHtml(e.message)+'</div>';
+      });
+  }
+
+  document.getElementById('photoList').addEventListener('click', function(e){
+    var btn = e.target.closest('[data-action="delPhoto"]');
+    if(!btn) return;
+    var id = btn.getAttribute('data-id');
+    if(!confirm('Remove this photo?')) return;
+    btn.disabled = true;
+    fetch('/api/gallery-delete', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-admin-token': ADMIN_TOKEN },
+      body: JSON.stringify({ id: id })
+    })
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        if(res.error){ alert('Could not remove photo: ' + res.error); return; }
+        renderPhotos();
+      })
+      .catch(function(e){ alert('Could not remove photo: ' + e.message); });
+  });
+
+  function addPhoto(payload){
+    var btn = document.getElementById('addPhotoBtn');
+    btn.disabled = true;
+    fetch('/api/gallery-upload', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-admin-token': ADMIN_TOKEN },
+      body: JSON.stringify(payload)
+    })
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        btn.disabled = false;
+        if(res.error){ alert('Upload failed: ' + res.error); return; }
+        document.getElementById('gPhotoUrl').value = '';
+        document.getElementById('gPhotoFile').value = '';
+        document.getElementById('gCaption').value = '';
+        renderPhotos();
+        var msg = document.getElementById('photoMsg');
+        msg.style.display = 'block';
+        setTimeout(function(){ msg.style.display = 'none'; }, 2200);
+      })
+      .catch(function(e){
+        btn.disabled = false;
+        alert('Upload failed: ' + e.message);
+      });
+  }
+
+  document.getElementById('addPhotoBtn').addEventListener('click', function(){
+    var fileInput = document.getElementById('gPhotoFile');
+    var url = document.getElementById('gPhotoUrl').value.trim();
+    var caption = document.getElementById('gCaption').value.trim();
+    var category = document.getElementById('gCategory').value;
+
+    if(fileInput.files && fileInput.files[0]){
+      var file = fileInput.files[0];
+      if(file.size > 4 * 1024 * 1024){
+        alert('Please choose an image under 4MB.');
+        return;
+      }
+      var reader = new FileReader();
+      reader.onload = function(ev){
+        var dataUrl = ev.target.result; // "data:image/jpeg;base64,AAAA..."
+        var commaIdx = dataUrl.indexOf(',');
+        addPhoto({
+          imageBase64: dataUrl.slice(commaIdx + 1),
+          contentType: file.type || 'image/jpeg',
+          caption: caption,
+          category: category
+        });
+      };
+      reader.readAsDataURL(file);
+    } else if(url){
+      addPhoto({ imageUrl: url, caption: caption, category: category });
+    } else {
+      alert('Please upload a photo or paste an image URL.');
+    }
+  });
+
+  // ---------- Notices management ----------
+  function renderNoticesAdmin(){
+    var items = getNotices();
+    var wrap = document.getElementById('noticeListAdmin');
+    if(!items.length){
+      wrap.innerHTML = '<div class="empty">No announcements yet. Add one above.</div>';
+      return;
+    }
+    wrap.innerHTML = items.map(function(n, i){
+      return '<div class="n-item">'
+        + '<div class="n-badge"><b>'+escapeHtml(n.day)+'</b>'+escapeHtml(n.mon)+'</div>'
+        + '<div class="n-body"><h4>'+escapeHtml(n.title)+'</h4><p>'+escapeHtml(n.desc)+'</p></div>'
+        + '<button class="a-btn danger" data-idx="'+i+'" data-action="delNotice">Remove</button>'
+        + '</div>';
+    }).join('');
+  }
+
+  document.getElementById('noticeListAdmin').addEventListener('click', function(e){
+    var btn = e.target.closest('[data-action="delNotice"]');
+    if(!btn) return;
+    var idx = parseInt(btn.getAttribute('data-idx'), 10);
+    var items = getNotices();
+    items.splice(idx, 1);
+    setNotices(items);
+    renderNoticesAdmin();
+  });
+
+  document.getElementById('addNoticeBtn').addEventListener('click', function(){
+    var day = document.getElementById('nDay').value.trim();
+    var mon = document.getElementById('nMon').value.trim();
+    var title = document.getElementById('nTitle').value.trim();
+    var desc = document.getElementById('nDesc').value.trim();
+    if(!day || !mon || !title){
+      alert('Please fill in day, month and title.');
+      return;
+    }
+    var items = getNotices();
+    items.unshift({day: day, mon: mon, title: title, desc: desc});
+    setNotices(items);
+    document.getElementById('nDay').value = '';
+    document.getElementById('nMon').value = '';
+    document.getElementById('nTitle').value = '';
+    document.getElementById('nDesc').value = '';
+    renderNoticesAdmin();
+    var msg = document.getElementById('noticeMsg');
+    msg.style.display = 'block';
+    setTimeout(function(){ msg.style.display = 'none'; }, 2200);
+  });
+})();
+</script>
+
+</body>
+</html>
